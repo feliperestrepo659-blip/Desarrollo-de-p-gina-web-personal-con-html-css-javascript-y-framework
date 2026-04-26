@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacta a Krea Studio para tu proyecto de branding, diseño web o marketing digital. Respondemos en menos de 24 horas." />
+  <meta name="keywords" content="contacto, krea studio, propuesta, branding, diseño web, agencia creativa, Colombia" />
+  <meta name="author" content="Felipe Restrepo" />
+  <meta property="og:title" content="Contacto — Krea Studio" />
+  <meta property="og:description" content="¿Tienes un proyecto en mente? Cuéntanos y te enviamos una propuesta sin costo en menos de 24 horas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kreastudio.netlify.app/contacto.html" />
+
+  <title>Contacto — Krea Studio</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .faq-item {
+      border-bottom: 1px solid var(--color-border);
+      padding: 1.2rem 0;
+    }
+    .faq-item:first-child { padding-top: 0; }
+    .faq-question {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--color-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .faq-question::after {
+      content: '+';
+      font-size: 1.3rem;
+      font-weight: 300;
+      color: var(--color-primary);
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+    .faq-item.open .faq-question::after { transform: rotate(45deg); }
+    .faq-answer {
+      font-size: 0.9rem;
+      color: var(--color-muted);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 200px;
+      padding-top: 0.7rem;
+    }
+
+    .char-count {
+      font-size: 0.78rem;
+      color: var(--color-muted);
+      text-align: right;
+      margin-top: 0.3rem;
+    }
+    .char-count.warning { color: #e74c3c; }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-krea navbar-expand-lg" aria-label="Navegación principal">
+    <div class="container-custom d-flex align-items-center w-100">
+      <a class="navbar-brand me-auto" href="index.html">Krea<span>.</span>Studio</a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false"
+              aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="informacion.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Portafolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="tabla.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== PAGE HEADER ==================== -->
+  <header class="page-header" aria-label="Encabezado de contacto">
+    <div class="container-custom">
+      <span class="section-label" style="background:rgba(255,255,255,0.12);color:var(--color-accent);">Hablemos</span>
+      <h1>Contáctanos</h1>
+      <p>Cuéntanos tu proyecto y en menos de 24 horas tienes una propuesta sin costo.</p>
+      <nav class="breadcrumb-krea" aria-label="Ruta de navegación">
+        <a href="index.html">Inicio</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Contacto</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section" aria-labelledby="contacto-titulo">
+      <div class="container-custom">
+
+        <div class="row g-5 align-items-start">
+
+          <!-- Información de contacto -->
+          <aside class="col-lg-4" aria-label="Información de contacto">
+            <div class="contact-info-box">
+              <span class="section-label" style="background:rgba(255,255,255,0.15);color:#fff;">Información</span>
+              <h3>¿Cómo encontrarnos?</h3>
+              <p>Estamos disponibles de lunes a viernes, 8 a.m. – 6 p.m. (hora Colombia).</p>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrap" aria-hidden="true">📍</div>
+                <div>
+                  <strong>Dirección</strong>
+                  <span>Calle 10 # 43E-31, El Poblado<br>Medellín, Antioquia, Colombia</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrap" aria-hidden="true">📞</div>
+                <div>
+                  <strong>Teléfono</strong>
+                  <span>+57 300 123 4567</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrap" aria-hidden="true">✉️</div>
+                <div>
+                  <strong>Correo</strong>
+                  <span>hola@kreastudio.co</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon-wrap" aria-hidden="true">💬</div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>+57 300 987 6543</span>
+                </div>
+              </div>
+
+              <!-- Horarios -->
+              <div style="margin-top:2rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.2);">
+                <strong style="display:block; font-family:var(--font-display); font-size:0.88rem; margin-bottom:0.8rem; color:#fff;">Horario de atención</strong>
+                <div style="display:flex; justify-content:space-between; font-size:0.83rem; margin-bottom:0.4rem;">
+                  <span style="color:rgba(255,255,255,0.7);">Lunes – Viernes</span>
+                  <span style="color:#fff; font-weight:600;">8:00 – 18:00</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:0.83rem; margin-bottom:0.4rem;">
+                  <span style="color:rgba(255,255,255,0.7);">Sábados</span>
+                  <span style="color:#fff; font-weight:600;">9:00 – 13:00</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:0.83rem;">
+                  <span style="color:rgba(255,255,255,0.7);">Domingos</span>
+                  <span style="color:rgba(255,255,255,0.5);">Cerrado</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ -->
+            <div style="margin-top:2rem;">
+              <h4 class="mb-3" style="font-size:1rem;">Preguntas frecuentes</h4>
+
+              <div class="faq-item">
+                <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                  ¿Cuánto cuesta un proyecto?
+                </div>
+                <div class="faq-answer">
+                  Cada proyecto es único. Los precios dependen del alcance y el plan elegido. 
+                  Te enviamos una propuesta detallada sin compromiso.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                  ¿Cuánto tiempo tarda la entrega?
+                </div>
+                <div class="faq-answer">
+                  En promedio, entre 2 y 4 semanas dependiendo del servicio. 
+                  Los proyectos de branding básico pueden entregarse en 10 días hábiles.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                  ¿Trabajan con negocios fuera de Medellín?
+                </div>
+                <div class="faq-answer">
+                  Sí, trabajamos 100% en línea con clientes en toda Colombia y Latinoamérica. 
+                  Tenemos clientes en 5 países.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+                  ¿Ofrecen soporte después de la entrega?
+                </div>
+                <div class="faq-answer">
+                  Los planes Estándar y Premium incluyen soporte post-lanzamiento por 30 días. 
+                  También ofrecemos planes de mantenimiento mensual.
+                </div>
+              </div>
+            </div>
+
+          </aside>
+
+          <!-- FORMULARIO DE CONTACTO -->
+          <div class="col-lg-8">
+            <span class="section-label">Escríbenos</span>
+            <h2 id="contacto-titulo" class="fade-in-up">Cuéntanos tu proyecto</h2>
+            <p class="fade-in-up" style="margin-bottom:2rem;">
+              Completa el formulario y un miembro de nuestro equipo se pondrá en contacto 
+              contigo en menos de 24 horas con una propuesta personalizada.
+            </p>
+
+            <!-- Mensaje de éxito -->
+            <div class="form-success-msg" id="form-success" role="alert" aria-live="polite">
+              <span aria-hidden="true">✅</span>
+              ¡Mensaje enviado con éxito! Te contactaremos en menos de 24 horas.
+            </div>
+
+            <form id="contactForm" class="form-krea" novalidate aria-label="Formulario de contacto Krea Studio">
+
+              <!-- Nombre y Email en la misma fila -->
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="nombre">
+                    Nombre completo <span aria-hidden="true" style="color:var(--color-primary);">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ej. Felipe Restrepo"
+                    minlength="3"
+                    required
+                    autocomplete="name"
+                    aria-required="true"
+                    aria-describedby="err-nombre"
+                  />
+                  <div class="field-error" id="err-nombre" role="alert"></div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="email">
+                    Correo electrónico <span aria-hidden="true" style="color:var(--color-primary);">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    placeholder="tucorreo@ejemplo.com"
+                    required
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="err-email"
+                  />
+                  <div class="field-error" id="err-email" role="alert"></div>
+                </div>
+              </div>
+
+              <!-- Teléfono y Empresa -->
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="telefono">Teléfono / WhatsApp</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="telefono"
+                    name="telefono"
+                    placeholder="+57 300 000 0000"
+                    autocomplete="tel"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="empresa">Nombre de tu negocio</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="empresa"
+                    name="empresa"
+                    placeholder="Ej. Mi Tienda S.A.S."
+                    autocomplete="organization"
+                  />
+                </div>
+              </div>
+
+              <!-- SELECT: Servicio -->
+              <div class="mb-3">
+                <label class="form-label" for="servicio">
+                  ¿Qué servicio necesitas? <span aria-hidden="true" style="color:var(--color-primary);">*</span>
+                </label>
+                <select
+                  class="form-select"
+                  id="servicio"
+                  name="servicio"
+                  required
+                  aria-required="true"
+                  aria-describedby="err-servicio"
+                >
+                  <option value="" disabled selected>Selecciona un servicio</option>
+                  <option value="branding">Branding e Identidad Visual</option>
+                  <option value="web">Diseño y Desarrollo Web</option>
+                  <option value="ecommerce">Tienda en Línea (E-commerce)</option>
+                  <option value="marketing">Marketing Digital y Redes Sociales</option>
+                  <option value="fotografia">Fotografía y Video Profesional</option>
+                  <option value="consultoria">Consultoría Creativa</option>
+                  <option value="otro">Otro / No estoy seguro</option>
+                </select>
+                <div class="field-error" id="err-servicio" role="alert"></div>
+              </div>
+
+              <!-- SELECT: Presupuesto -->
+              <div class="mb-3">
+                <label class="form-label" for="presupuesto">Presupuesto aproximado</label>
+                <select class="form-select" id="presupuesto" name="presupuesto">
+                  <option value="" disabled selected>Selecciona un rango</option>
+                  <option value="menos1m">Menos de $1.000.000 COP</option>
+                  <option value="1a3m">$1.000.000 – $3.000.000 COP</option>
+                  <option value="3a6m">$3.000.000 – $6.000.000 COP</option>
+                  <option value="6a10m">$6.000.000 – $10.000.000 COP</option>
+                  <option value="mas10m">Más de $10.000.000 COP</option>
+                </select>
+              </div>
+
+              <!-- Mensaje -->
+              <div class="mb-3">
+                <label class="form-label" for="mensaje">
+                  Cuéntanos tu proyecto <span aria-hidden="true" style="color:var(--color-primary);">*</span>
+                </label>
+                <textarea
+                  class="form-control"
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  placeholder="Describe brevemente tu negocio, qué necesitas y cuáles son tus objetivos principales..."
+                  minlength="20"
+                  required
+                  aria-required="true"
+                  aria-describedby="err-mensaje"
+                ></textarea>
+                <div class="char-count" id="charCount" aria-live="polite">0 / 20 caracteres mínimos</div>
+                <div class="field-error" id="err-mensaje" role="alert"></div>
+              </div>
+
+              <!-- ¿Cómo nos encontraste? -->
+              <div class="mb-3">
+                <label class="form-label" for="origen">¿Cómo nos encontraste?</label>
+                <select class="form-select" id="origen" name="origen">
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option value="instagram">Instagram</option>
+                  <option value="referido">Referido / Recomendación</option>
+                  <option value="google">Búsqueda en Google</option>
+                  <option value="linkedin">LinkedIn</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <!-- CHECKBOX obligatorio: Términos -->
+              <div class="mb-4">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="terminos"
+                    name="terminos"
+                    required
+                    aria-required="true"
+                    aria-describedby="err-terminos"
+                  />
+                  <label class="form-check-label" for="terminos" style="font-size:0.88rem; color:var(--color-mid);">
+                    He leído y acepto la 
+                    <a href="#" style="color:var(--color-primary); text-decoration:underline;">política de privacidad</a> 
+                    y los 
+                    <a href="#" style="color:var(--color-primary); text-decoration:underline;">términos de uso</a> 
+                    de Krea Studio. <span aria-hidden="true" style="color:var(--color-primary);">*</span>
+                  </label>
+                </div>
+                <div class="field-error" id="err-terminos" role="alert"></div>
+              </div>
+
+              <!-- CHECKBOX opcional: Newsletter -->
+              <div class="mb-4">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="newsletter"
+                    name="newsletter"
+                  />
+                  <label class="form-check-label" for="newsletter" style="font-size:0.88rem; color:var(--color-mid);">
+                    Quiero recibir contenido gratuito sobre branding y emprendimiento (sin spam, lo prometemos).
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary btn-submit" style="font-size:1rem; padding:1em 2em;">
+                Enviar mensaje
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11z"/>
+                </svg>
+              </button>
+
+              <p style="font-size:0.78rem; color:var(--color-muted); margin-top:1rem;">
+                Los campos marcados con <span style="color:var(--color-primary);">*</span> son obligatorios.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer aria-label="Pie de página">
+    <div class="container-custom">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Krea<span>.</span>Studio</div>
+          <p>Agencia creativa para emprendedores con visión.</p>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-2">
+          <div class="footer-heading">Páginas</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="informacion.html">Nosotros</a></li>
+            <li><a href="galeria.html">Portafolio</a></li>
+            <li><a href="tabla.html">Proyectos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Servicios</div>
+          <ul class="footer-links">
+            <li><a href="informacion.html">Branding</a></li>
+            <li><a href="informacion.html">Diseño Web</a></li>
+            <li><a href="informacion.html">Marketing</a></li>
+            <li><a href="informacion.html">E-commerce</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2">
+          <div class="footer-heading">Contacto</div>
+          <ul class="footer-links">
+            <li><a href="mailto:hola@kreastudio.co">hola@kreastudio.co</a></li>
+            <li><a href="tel:+573001234567">+57 300 123 4567</a></li>
+            <li><a href="#">Medellín, Colombia</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-bottom text-center">&copy; 2025 Krea Studio — Herramientas de Programación III · Felipe Restrepo</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+  <script>
+    /* Contador de caracteres del textarea */
+    const textarea  = document.getElementById('mensaje');
+    const charCount = document.getElementById('charCount');
+
+    if (textarea && charCount) {
+      textarea.addEventListener('input', function() {
+        const len = this.value.trim().length;
+        charCount.textContent = `${len} / 20 caracteres mínimos`;
+        charCount.classList.toggle('warning', len > 0 && len < 20);
+      });
+    }
+
+    /* FAQ accordion */
+    document.querySelectorAll('.faq-question').forEach(q => {
+      const activate = () => {
+        const item = q.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        // Cerrar todos
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        // Abrir el actual si estaba cerrado
+        if (!isOpen) {
+          item.classList.add('open');
+          q.setAttribute('aria-expanded', 'true');
+        }
+      };
+
+      q.addEventListener('click', activate);
+      q.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activate(); }
+      });
+    });
+  </script>
+</body>
+</html>
